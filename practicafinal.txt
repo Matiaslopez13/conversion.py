@@ -1,0 +1,25 @@
+--------------------------------------------
+Problemática:
+La empresa mexicana SuperTech está perdiendo dinero porque en las transacciones
+dede moneda internacional hay muchos errores del personal al realziar cálculos
+a mano para pasar de Euro a Peso Mexicano y Dólar a Peso Mexicano en los pagos
+de importaciones.
+--------------------------------------------
+
+--------------------------------------------
+Pseudocódigo:
+
+Inicio de algoritmo:
+    #Paso 1: Definir el valor actual del Euro y Dolar con respecto al peso mexicano.
+        definir tipo_cambio_eur_a_mex=23.79
+        definir tipo_cambio_usd_a_mex=20.75
+    #Paso 2: Ingresar cantidad, y tipo de cambio
+        tipo_cambio=input("Seleccione tipo de cambio: ")
+        monto=input("Ingrese total: ")
+    #Paso 2: En base a la cantidad y tipo de cambio realizar conversión
+        if tipo_cambio=tipo_cambio_eur_a_mex:
+         print(monto*tipo_cambio_eur_a_mex)
+        else:
+            print(monto*tipo_cambio_usd_a_mex)
+    #Paso 3: Arrojar el resultado de la conversión
+Fin
